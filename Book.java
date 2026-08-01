@@ -1,7 +1,7 @@
 public class Book {
     private final String title;
     private final Author author;
-    int publishingYear;
+    private int publishingYear;
 
     public Book(String title, Author author, int publishingYear) {
         this.title = title;

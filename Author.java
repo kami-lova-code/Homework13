@@ -1,6 +1,6 @@
 public class Author {
-     final String firstName;
-     final String lastName;
+    private final String firstName;
+    private final String lastName;
 
 
     public Author(String firstName, String lastName) {
